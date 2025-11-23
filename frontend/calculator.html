@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>CALCULATOR</title>
+    </head>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <body>
+        <div style="text-align: center;font-size: 30px;">
+            SIMPLE CALCULATOR
+        </div>
+        <br>
+        <div>
+            <input type="number" placeholder="value 1" id="num1" style="height: 40px;width: 200px;">
+        </br>
+        </br>
+            <input type="number" placeholder="value 2" id="num2" style="height: 40px;width: 200px;">
+        </br>
+        </br>
+        </div>
+        <div>
+            <button onclick="sum()" style="height: 20px;width: 30px;">+</button>
+            <button onclick="sub()" style="height: 20px;width: 30px;">-</button>
+            <button onclick="mul()" style="height: 20px;width: 30px;">*</button>
+            <button onclick="div()" style="height: 20px;width: 30px;">/</button>
+        </div>
+        <script src="calculator.js"></script>
+        </br>
+        RESULT
+        </br>
+        <h1 id="result"></h1h1>
+    </body>
+</html>
